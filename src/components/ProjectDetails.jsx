@@ -37,7 +37,18 @@ const ProjectDetails = () => {
         />
       );
     }
-    
+
+    if (typeof content === 'object' && content.type === 'youtube') {
+      return (
+        <iframe
+          src={content.src}
+          title={`${project.title} showcase`}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        />
+      );
+    }
+
     // Default to image (string)
     return <img src={content} alt="Visual" />;
   };

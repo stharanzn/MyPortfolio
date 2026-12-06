@@ -76,6 +76,13 @@
   transition: transform 0.5s ease;
 }
 
+.zigzag-image iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+}
+
 .zigzag-image:hover img {
   transform: scale(1.03);
 }

@@ -11,6 +11,7 @@ import BajajSpotNWin from "../assets/images/bajaj-spot-n-win.png";
 import BajajFruityFusion from "../assets/images/bajaj-fruity-fusion.png";
 import BajajHookTheFish from "../assets/images/bajaj-hook-the-fish.png";
 import BajajDriftMaster from "../assets/images/bajaj-drift-master.png"
+import CanvasAnimationUtilityPoster from "../assets/images/CanvasAnimationUtilityPoster.png";
 
 import Amazon from "../assets/images/logos/amazon.png"
 import Honda from "../assets/images/logos/honda.png"
@@ -100,6 +101,47 @@ export const githubConfig = {
 };
 
 export const customProjects = [
+  {
+    id: "canvas-animation-utility",
+    imageUrl: CanvasAnimationUtilityPoster,
+    title: "Canvas Animation Utility",
+
+    description: "A Unity editor tool published on the Unity Asset Store: timeline-based UI animations and screen-stack navigation for Canvas UI, previewed right in Edit Mode. Powered by DOTween.",
+
+    detailedDescription: "Canvas Animation Utility is a Unity editor extension I designed, built and published on the Unity Asset Store. It replaces hand-written UI tween code with a timeline inspector: each UI element gets enter and exit tracks of Fly, Fade, Scale and Rotate behaviours with per-clip delay, duration, ease and offset. A canvas-level component sequences those elements and manages screen-stack navigation between screens, and the whole thing can be scrubbed and previewed in Edit Mode without entering Play Mode.",
+
+    gallery: [
+      CanvasAnimationUtilityPoster,
+      { type: 'youtube', src: "https://www.youtube.com/embed/gZoV18F3dTk" }
+    ],
+
+    techStack: ["Unity 3D", "C#", "DOTween"],
+
+    extendedTech: ["Unity 6", "C#", "DOTween", "Custom Editor Tooling", "Built-in / URP / HDRP"],
+
+    features: [
+      "Timeline inspector for enter and exit animations",
+      "Edit Mode preview, with no need to enter Play Mode",
+      "Fly, Fade, Scale and Rotate behaviours with delay, duration, ease and offset",
+      "Screen-stack navigation, with optional wait for the previous screen to close",
+      "Compatible with Built-in, URP and HDRP"
+    ],
+
+    challenges: "The core challenge was making animations preview accurately in Edit Mode, where tweens do not normally run, and restoring every element to its authored state afterwards so a preview never dirties the scene. The second was presenting many overlapping, per-element animation clips in a custom inspector timeline that stays readable and editable.",
+
+    requirements: [
+      "Author UI animations without writing tween code",
+      "Preview without entering Play Mode",
+      "Work across all render pipelines"
+    ],
+
+    videoUrl: "https://www.youtube.com/embed/gZoV18F3dTk",
+
+    links: [
+      { label: "Asset Store", url: "https://assetstore.unity.com/packages/tools/gui/canvas-utility-365610" },
+      { label: "Watch Showcase", url: "https://youtu.be/gZoV18F3dTk" }
+    ]
+  },
   {
     id: "motion-design-amazon",
     imageUrl: "https://raw.githubusercontent.com/stharanzn/MyPortfolio/dev-v2/src/assets/AmazonPic.jpg",
